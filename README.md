@@ -401,3 +401,12 @@ Exploring new ideas in:
 </div>
 
 <!-- ===================== END ===================== -->
+
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/kavinns/kavinns/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%" />
+</div>
