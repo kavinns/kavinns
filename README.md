@@ -27,37 +27,56 @@
 
 <!-- ===================== ABOUT ===================== -->
 
+
 ## 👨‍💻 About Me
 
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Kavin N S"
-        self.role = "Full Stack Developer"
-        self.education = "BE Computer Science Engineering"
-        self.languages = ["Python", "JavaScript", "Java", "C"]
-        self.interests = [
-            "Full Stack Development",
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Software Engineering",
-            "Problem Solving"
-        ]
+<div align="center">
 
-    def ambition(self):
-        return "Building technology that solves real-world problems."
+### Hi, I'm Kavin N S! 👋
 
-me = Developer()
-```
+**Full-Stack Developer | Computer Science Engineer | AI Enthusiast**
 
-- 🎓 Computer Science Engineering student.
-- 💻 Passionate about full-stack application development.
-- 🤖 Interested in AI, ML and intelligent systems.
-- ⚙️ Building applications using modern web technologies.
-- 🌱 Continuously learning and improving my engineering skills.
-- 🎯 Focused on creating scalable and meaningful software.
+*Passionate about engineering innovative solutions through code.*
 
----
+</div>
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+### 🚀 Who Am I?
+
+- 🎓 BE Computer Science Engineering student
+- 💻 Full-stack application developer
+- 🤖 Exploring AI and Machine Learning
+- ⚡ Interested in scalable software solutions
+- 🌱 Always learning new technologies
+- 🎯 Focused on building real-world applications
+
+</td>
+<td width="40%" valign="top">
+
+### 💡 Quick Profile
+
+| Category | Details |
+|---|---|
+| Role | Developer |
+| Primary Language | Python |
+| Frontend | React |
+| Backend | FastAPI |
+| Database | MySQL |
+| Interests | AI / ML |
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+**"Turning ideas into intelligent digital solutions."**
+
+</div>
+
 
 <!-- ===================== TECH STACK ===================== -->
 
