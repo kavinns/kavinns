@@ -1,147 +1,151 @@
 
-# ⚡ KAVIN N S | DEVELOPER
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:111827,100:00D9FF&height=220&section=header&text=KAVIN%20N%20S&fontSize=55&fontColor=ffffff" width="100%" />
-</p>
+# 👋 Hi, I'm Kavin N S
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Python+Developer;React+Developer;AI+%2F+ML+Enthusiast;Always+Learning+and+Building" />
-</p>
+### 💻 Full-Stack Developer | AI & ML Enthusiast | BE CSE Student
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kavinns&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS" />
-  <img src="https://img.shields.io/github/followers/kavinns?style=for-the-badge&color=blue&label=FOLLOWERS" />
-</p>
+Building modern applications, exploring AI, and turning ideas into real-world projects.
+
+[![GitHub](https://img.shields.io/badge/GitHub-kavinns-181717?style=for-the-badge&logo=github)](https://github.com/kavinns)
+[![Profile Views](https://komarev.com/ghpvc/?username=kavinns&style=for-the-badge&color=blueviolet)](https://github.com/kavinns)
+
+</div>
 
 ---
 
-## 👨‍💻 ABOUT ME
+## 🚀 About Me
 
-Hi! I'm **Kavin N S**, a Computer Science Engineering student and aspiring Software Engineer.
-
-- 🎓 Computer Science Engineering Student
-- 💻 Full-Stack Developer
-- 🐍 Python Developer
-- ⚛️ React & JavaScript Developer
-- 🤖 AI & Machine Learning Enthusiast
-- 🚀 Interested in building real-world applications
-- 🌱 Always learning new technologies
+- 🎓 BE Computer Science Engineering Student
+- 💻 Interested in Full-Stack Development
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 🌱 Currently improving my development and problem-solving skills
+- ⚡ Love building useful and innovative projects
+- 🎯 Goal: Become a skilled Software Developer
 
 ---
 
-## ⚡ TECH STACK
+## 🛠️ Tech Stack
 
 ### Programming Languages
-
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,html,css" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,ts" />
 </p>
 
 ### Frontend Development
-
 <p>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite" />
 </p>
 
 ### Backend Development
-
 <p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,nodejs" />
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs" />
 </p>
 
-### Database
-
+### Database & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,postgres,redis" />
-</p>
-
-### Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker" />
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,postman" />
 </p>
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## 💡 Featured Projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| 🌍 Earth Guardian Grid | Distributed disaster prediction system | Python, ESP32, AI |
-| 🤖 MediAware AI | AI-powered public health chatbot | FastAPI, React Native |
-| ☀️ SolarMatrix | Solar energy calculator | JavaScript, HTML, CSS |
-| 📅 Appointment Booking | Appointment management system | React, Tailwind |
-| 🔍 CrimeGPT | Crime intelligence assistant | React, FastAPI, ML |
+### 🌍 Earth Guardian Grid
+AI-based distributed disaster prediction system designed to monitor environmental conditions and detect potential disasters using sensor nodes.
 
-[Explore all my repositories](https://github.com/kavinns?tab=repositories)
+**Tech:** Python, ESP32, AI, IoT
 
----
+### 🏥 MediAware
+AI-driven public health chatbot concept designed to provide accessible health-related information.
 
-## 📊 GITHUB STATISTICS
+**Tech:** Python, FastAPI, React Native
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kavinns&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavinns&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</p>
+### ☀️ SolarMatrix
+A JavaScript-based solar calculator project.
 
----
+**Tech:** HTML, CSS, JavaScript
 
-## 🔥 CONTRIBUTION STREAK
+### 📅 Appointment Booking System
+A responsive appointment management application with dashboard and calendar features.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=kavinns&theme=tokyonight&hide_border=true" />
-</p>
+**Tech:** React, Tailwind CSS, JavaScript
+
+### 🤖 CrimeGPT
+An AI-powered crime prediction and intelligence assistant project concept.
+
+**Tech:** React, TypeScript, FastAPI, Python, Machine Learning
 
 ---
 
-## 🏆 GITHUB TROPHIES
+## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=kavinns&theme=tokyonight&no-frame=true&no-bg=true&row=1" width="100%" />
-</p>
+<div align="center">
 
----
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=kavinns&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-## 📈 CONTRIBUTION GRAPH
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavinns&layout=compact&theme=tokyonight&hide_border=true" />
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kavinns&theme=tokyo-night&hide_border=true" width="100%" />
-</p>
+</div>
 
 ---
 
-## 🎯 MY GOALS
+## 🔥 GitHub Streak
 
-- [ ] Master Full-Stack Development
-- [ ] Build advanced AI applications
-- [ ] Improve Data Structures and Algorithms
-- [ ] Contribute to Open Source
-- [ ] Build scalable software projects
-- [ ] Become a professional Software Engineer
+<div align="center">
 
----
+<img src="https://streak-stats.demolab.com?user=kavinns&theme=tokyonight&hide_border=true" />
 
-## 🤝 CONNECT WITH ME
-
-<p align="center">
-  <a href="https://github.com/kavinns">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+</div>
 
 ---
 
-<h3 align="center">⚡ THINK. CODE. BUILD. INNOVATE.</h3>
+## 🏆 GitHub Highlights
 
-<p align="center">
-  <i>"Great things are built one line of code at a time."</i>
-</p>
+<div align="center">
 
-<p align="center">
-  Thanks for visiting my profile! ⭐
-</p>
+![Repositories](https://img.shields.io/badge/Repositories-Explore-blue?style=for-the-badge&logo=github)
+![Open Source](https://img.shields.io/badge/Open%20Source-Learner-green?style=for-the-badge&logo=opensourceinitiative)
+![Developer](https://img.shields.io/badge/Developer-Full%20Stack-purple?style=for-the-badge&logo=code)
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:111827,100:050816&height=120&section=footer" width="100%" />
-</p>
+</div>
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kavinns&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Activity Graph" />
+
+</div>
+
+---
+
+## 🎯 Current Goals
+
+- 🚀 Build real-world full-stack applications
+- 🤖 Learn more about AI and Machine Learning
+- 🌐 Improve backend development skills
+- 💡 Contribute to open-source projects
+- 📚 Strengthen Data Structures and Algorithms
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kavinns)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💻 "Code. Learn. Build. Repeat."
+
+⭐ Thanks for visiting my profile!
+
+</div>
